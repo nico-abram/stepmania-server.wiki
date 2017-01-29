@@ -1,0 +1,1 @@
+The conf module takes care of loading the config file and allows easy access to the config options.
