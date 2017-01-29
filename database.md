@@ -1,0 +1,1 @@
+The database module defines a Databae class wich takes care of initializing our sqlalchemy database/engine. It also defines the session_scope, create_tables and recreate_tables methods.
