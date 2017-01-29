@@ -1,0 +1,1 @@
+The chathelper module contains some color handling functionss used for chat messages.
