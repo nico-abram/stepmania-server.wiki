@@ -1,0 +1,1 @@
+Each module inside the controller package has a command, and it's handle function is executed on that command. These commands are defined in the smutils.smpacket module. They're executed in StepmaniaServer.handle_packet and kept/loaded in controllers[command].
