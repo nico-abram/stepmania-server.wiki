@@ -6,7 +6,7 @@ Packages
 * [[Models|Models]]
 * [[Chat Commands|ChatCommands]]
 * [[Plugins|Plugins]]
-* [[SMUtils|SMUtils]
+* [[SMUtils|SMUtils]]
 
 Modules
 ===
