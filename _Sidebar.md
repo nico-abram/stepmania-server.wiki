@@ -4,18 +4,18 @@ Packages
 ======
 * [[Controllers|Controllers]]
 * [[Models|Models]]
-* [[Ability|ability]]
 Modules
 ======
 * [[Conf|conf]]
-* [[ChatHelper|chathelper]]
-* [[StepmaniaController|stepmaniacontroller]]
 * [[database|database]]
+* [[StepmaniaController|stepmania_controller]]
+* [[Ability|ability]]
+* [[ChatHelper|chathelper]]
 
 Controllers
 =====
-* [[request_start_game|request_start_game]]
+* [[RequestStartGame|request_start_game]]
 
 Models
 =====
-* [[users|users]]
+* [[Users|users]]
