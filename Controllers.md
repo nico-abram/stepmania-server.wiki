@@ -3,7 +3,7 @@ The controllers package is where the controllers go. Inside it's modules there a
 
 Here's an example:
 
-
+```python
 class RoomInfoController(StepmaniaController):
     command = smpacket.SMOClientCommand.ROOMINFO
     require_login = True
@@ -11,7 +11,7 @@ class RoomInfoController(StepmaniaController):
     def handle(self):
         room = self.session.query(models.Room).filter_by(name=self.packet["room"]).first()
         self.send(room.room_info)
-
+```
 
 When the client asks us to send it the updated info of a room the handle() function will be called. Then we will query to find the room they're asking for and send the info.
 
