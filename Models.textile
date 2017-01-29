@@ -4,7 +4,7 @@ Inside each module there's a class which defines the structure of a table. The _
 
 Example:
 
-
+```python
 class Ban(schema.Base):
     __tablename__ = 'bans'
 
@@ -21,3 +21,4 @@ class Ban(schema.Base):
     end_at     = Column(DateTime)
     created_at = Column(DateTime, default=datetime.datetime.now)
     updated_at = Column(DateTime, onupdate=datetime.datetime.now)
+```
