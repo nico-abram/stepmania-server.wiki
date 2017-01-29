@@ -1,0 +1,1 @@
+The stepmania_controller modules defines the StepmaniaController class. Instancess of this class are defined in the controllers package(folder), which are executed when the server recieves packets.
