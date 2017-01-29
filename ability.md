@@ -1,0 +1,1 @@
+This module handles a user's permissions. The Ability class is used to check if a player is allowed to perform an action, and the Permissions enum lists the different rights a player can have.
