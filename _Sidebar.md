@@ -4,6 +4,9 @@ Packages
 ===
 * [[Controllers|Controllers]]
 * [[Models|Models]]
+* [[Chat Commands|ChatCommands]]
+* [[Plugins|Plugins]]
+* [[SMUtils|SMUtils]
 
 Modules
 ===
@@ -47,3 +50,10 @@ Models
 * [[Schema|schema]]
 * [[Room|room]]
 * [[Privilege|privilege]]
+
+Chat Commands
+===
+* [[General|general]]
+* [[Ban|ban]]
+* [[Role|role]]
+* [[Room Update|room_update]]
